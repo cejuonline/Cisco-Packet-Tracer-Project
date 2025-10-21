@@ -1,0 +1,1 @@
+Designed a simulated college network with multiple departments using Cisco Packet Tracer. Configured VLANs, DHCP, DNS, FTP, and web services across a structured topology. Documented device configurations and service setups, and learned to troubleshoot routing and interconnectivity challenges. 
